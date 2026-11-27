@@ -144,7 +144,6 @@ motto:       "Building backend systems, AI-driven workflows, and useful digital 
 | | Activity | Repository | When |
 |:-:|---|---|--:|
 | ⬆️ | Pushed | [`oman-gold-api`](https://github.com/SulaimanAlfarsi/oman-gold-api) | Nov 08 |
-| ⬆️ | Pushed | [`Oracle-EBS`](https://github.com/SulaimanAlfarsi/Oracle-EBS) | Oct 27 |
 <!--END_SECTION:activity-->
 
 <!-- ============ FOOTER ============ -->
