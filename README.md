@@ -141,9 +141,7 @@ motto:       "Building backend systems, AI-driven workflows, and useful digital 
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-| | Activity | Repository | When |
-|:-:|---|---|--:|
-| ⬆️ | Pushed | [`oman-gold-api`](https://github.com/SulaimanAlfarsi/oman-gold-api) | Nov 08 |
+_No recent public activity._
 <!--END_SECTION:activity-->
 
 <!-- ============ FOOTER ============ -->
